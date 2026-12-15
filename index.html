@@ -1,413 +1,545 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Amir Khajegi - Academic Homepage</title>
-  <meta name="google-site-verification" content="K_ie5MN9640tAvOANUPr49IQwj_PgZLzewdi1qxNfJc" /> 
-  
-  <style>
-    :root {
-      --ink: #1a1a2e;
-      --muted: #5a5a72;
-      --accent: #1a5fb4;
-      --accent-soft: #e8f0fb;
-      --bg: #f7f8fc;
-      --card: #ffffff;
-      --line: #e3e6ef;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-    }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amir Saman Khajegi, PharmD | Glioblastoma, Sport Medicine, Psychiatry Research | Academic Homepage</title>
+<meta name="description" content="Amir Saman Khajegi, PharmD, USC Mann School of Pharmacy. Research on glioblastoma, IDH1-mutant glioma, sport medicine, and psychiatry and psychology. Publications, teaching, CV.">
+<meta name="author" content="Amir Saman Khajegi">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="google-site-verification" content="K_ie5MN9640tAvOANUPr49IQwj_PgZLzewdi1qxNfJc">
+<link rel="canonical" href="https://khajegi-byte.github.io/AKhajegi/">
 
-    /* ---------- Header ---------- */
-    header {
-      background: linear-gradient(135deg, #1a2a4a 0%, #2c4a7a 100%);
-      color: #fff;
-      padding: 56px 24px 44px;
-    }
-    .header-inner {
-      max-width: 1080px;
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 32px;
-    }
-    .avatar {
-      width: 132px; height: 132px;
-      border-radius: 50%;
-      background: rgba(255,255,255,0.15);
-      border: 3px solid rgba(255,255,255,0.55);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 2.6em; font-weight: bold; letter-spacing: 2px;
-      flex-shrink: 0;
-    }
-    .header-text h1 {
-      margin: 0 0 6px;
-      font-size: 2.1em;
-      letter-spacing: 0.3px;
-    }
-    .header-text .role {
-      margin: 0 0 10px;
-      font-size: 1.05em;
-      color: #d6e2f5;
-    }
-    .header-text .affil {
-      margin: 0;
-      font-size: 0.95em;
-      color: #b8c8e2;
-    }
-    .header-links {
-      margin-top: 14px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-    .header-links a {
-      color: #fff;
-      background: rgba(255,255,255,0.14);
-      padding: 5px 13px;
-      border-radius: 20px;
-      font-size: 0.88em;
-      font-family: Arial, sans-serif;
-    }
-    .header-links a:hover {
-      background: rgba(255,255,255,0.28);
-      text-decoration: none;
-    }
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Amir Saman Khajegi">
+<meta property="og:title" content="Amir Saman Khajegi, PharmD | Academic Homepage">
+<meta property="og:description" content="Research on glioblastoma, sport medicine, and psychiatry and psychology, with clinical translation. Publications, teaching, and CV.">
+<meta property="og:url" content="https://khajegi-byte.github.io/AKhajegi/">
+<meta property="profile:first_name" content="Amir Saman">
+<meta property="profile:last_name" content="Khajegi">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Amir Saman Khajegi, PharmD | Academic Homepage">
+<meta name="twitter:description" content="Research on glioblastoma, sport medicine, and psychiatry and psychology.">
 
-    /* ---------- Layout ---------- */
-    .wrap {
-      max-width: 1080px;
-      margin: 0 auto;
-      padding: 36px 24px 64px;
-      display: grid;
-      grid-template-columns: 280px 1fr;
-      gap: 36px;
-      align-items: start;
-    }
-    @media (max-width: 800px) {
-      .wrap { grid-template-columns: 1fr; }
-      .avatar { width: 96px; height: 96px; font-size: 2em; }
-      header { padding: 40px 20px 32px; }
-    }
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23811f33'/%3E%3Ctext x='50' y='66' font-family='Georgia,serif' font-size='50' font-weight='700' text-anchor='middle' fill='white'%3EAK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
-    /* ---------- Sidebar ---------- */
-    aside {
-      position: sticky;
-      top: 24px;
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 22px 20px;
-      font-family: Arial, sans-serif;
-      font-size: 0.92em;
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://khajegi-byte.github.io/AKhajegi/#website",
+      "url": "https://khajegi-byte.github.io/AKhajegi/",
+      "name": "Amir Saman Khajegi | Academic Homepage",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://khajegi-byte.github.io/AKhajegi/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://khajegi-byte.github.io/AKhajegi/#profile",
+      "url": "https://khajegi-byte.github.io/AKhajegi/",
+      "name": "Amir Saman Khajegi | Academic Homepage",
+      "mainEntity": {
+        "@id": "https://khajegi-byte.github.io/AKhajegi/#person"
+      },
+      "isPartOf": {
+        "@id": "https://khajegi-byte.github.io/AKhajegi/#website"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khajegi-byte.github.io/AKhajegi/#person",
+      "name": "Amir Saman Khajegi",
+      "alternateName": [
+        "Amir Khajegi",
+        "Amir-Saman Khajegi"
+      ],
+      "honorificSuffix": "PharmD",
+      "url": "https://khajegi-byte.github.io/AKhajegi/",
+      "email": "mailto:khajegi@usc.edu",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "USC Alfred E. Mann School of Pharmacy and Pharmaceutical Sciences",
+        "parentOrganization": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Southern California"
+        }
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Northern Michigan University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Limestone University"
+        }
+      ],
+      "knowsAbout": [
+        "Glioblastoma",
+        "IDH1-mutant glioma",
+        "Sport medicine",
+        "Psychiatry",
+        "Psychology",
+        "Clinical translation",
+        "Clinical pharmacy"
+      ],
+      "description": "Pharmacist and translational researcher at the USC Mann School of Pharmacy studying glioblastoma, sport medicine, and psychiatry and psychology."
+    },
+    {
+      "@type": "ItemList",
+      "name": "Publications of Amir Saman Khajegi",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "ScholarlyArticle",
+            "headline": "Integrating Clinical Pharmacy Teams into Primary Care Provider (PCP) Settings: Improving Workflow Efficiency, Reducing Multitasking, and Improving Provider Well-being",
+            "url": "https://khajegi-byte.github.io/AKhajegi/fip-2025-copenhagen.pdf",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Amir Saman Khajegi"
+              },
+              {
+                "@type": "Person",
+                "name": "Tatyana Gurvich"
+              }
+            ],
+            "datePublished": "2025"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "ScholarlyArticle",
+            "headline": "Integrated Molecular Profiling of Glioblastoma Identifies Molecular Heterogeneity and Rare Actionable Alterations in a Real-World Cohort: Exploratory Case Series",
+            "url": "https://khajegi-byte.github.io/AKhajegi/gbm-molecular-profiling.pdf",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Amir Saman Khajegi"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "ScholarlyArticle",
+            "headline": "IDH1 Status as a Potential Indicator of Recurrence in IDH1-Mutant Gliomas: Case Studies",
+            "url": "https://khajegi-byte.github.io/AKhajegi/idh1-recurrence-glioma.pdf",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Amir Saman Khajegi"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "ScholarlyArticle",
+            "headline": "Myxoid Stromal Change in an IDH1-Mutant Glioblastoma Harboring FGFR2 Fusions: A Case Report",
+            "url": "https://khajegi-byte.github.io/AKhajegi/fgfr2-fusion-gbm.pdf",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Amir Saman Khajegi"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "ScholarlyArticle",
+            "headline": "Rapid Perioperative IDH1 Mutation Detection in High-Grade Gliomas Using Novel LAMP Assay and IDH1 Peptide Nucleic Acid",
+            "url": "https://khajegi-byte.github.io/AKhajegi/lamp-idh1-perioperative.pdf",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Amir-Saman Khajegi"
+              },
+              {
+                "@type": "Person",
+                "name": "Stephanie Cheok"
+              },
+              {
+                "@type": "Person",
+                "name": "Jeffrey J. Feng"
+              },
+              {
+                "@type": "Person",
+                "name": "Oscar Aurelio"
+              },
+              {
+                "@type": "Person",
+                "name": "Gabriel Zada"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "ScholarlyArticle",
+            "headline": "Association of Creatine Monohydrate on Swimming Training and Sprint Swimming",
+            "url": "https://khajegi-byte.github.io/AKhajegi/creatine-swimming.pdf",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Amir Saman Khajegi"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "ScholarlyArticle",
+            "headline": "Precision Psychiatry for Major Depressive Disorder: A Systematic Review of the Evidence Base, Risk of Bias, and Gaps to Clinical Translation",
+            "url": "https://khajegi-byte.github.io/AKhajegi/precision-psychiatry-mdd.pdf",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Amir Saman Khajegi"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "ScholarlyArticle",
+            "headline": "Mental Health Stigma Across Social Contexts: Differential Compassion Toward Strangers Versus Loved Ones",
+            "url": "https://khajegi-byte.github.io/AKhajegi/mental-health-stigma.pdf",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Amir Saman Khajegi"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": "ScholarlyArticle",
+            "headline": "How Do You Feel When You Look at This Painting?",
+            "url": "https://khajegi-byte.github.io/AKhajegi/painting-feeling.pdf",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Amir Saman Khajegi"
+              }
+            ]
+          }
+        }
+      ]
     }
-    aside h3 {
-      margin: 0 0 12px;
-      font-size: 0.82em;
-      text-transform: uppercase;
-      letter-spacing: 1.2px;
-      color: var(--muted);
-      border-bottom: 1px solid var(--line);
-      padding-bottom: 8px;
-    }
-    aside ul { list-style: none; padding: 0; margin: 0 0 20px; }
-    aside li { margin-bottom: 8px; }
-    aside .nav a { display: block; padding: 4px 0; }
-    aside .focus span {
-      display: inline-block;
-      background: var(--accent-soft);
-      color: var(--accent);
-      border-radius: 6px;
-      padding: 3px 9px;
-      margin: 0 4px 6px 0;
-      font-size: 0.85em;
-    }
+  ]
+}
+</script>
 
-    /* ---------- Main ---------- */
-    main { min-width: 0; }
-    section {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 26px 28px;
-      margin-bottom: 26px;
-    }
-    section h2 {
-      margin: 0 0 18px;
-      font-size: 1.3em;
-      color: var(--ink);
-      padding-bottom: 10px;
-      border-bottom: 2px solid var(--accent-soft);
-    }
-    section p { margin: 0 0 12px; }
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f6f7f9; --surface: #ffffff; --ink: #18212e; --muted: #556072; --line: #dde2e9;
+    --accent: #811f33; --accent-ink: #ffffff; --tint: #f4e8ea; --hero: #161f2e; --hero-ink: #f1f4f8; --hero-muted: #aab4c3;
+    --serif: "Newsreader", Georgia, "Times New Roman", serif;
+    --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0e141d; --surface:#151d2a; --ink:#e7ecf3; --muted:#9ba7b9; --line:#263245;
+            --accent:#e08a9b; --accent-ink:#2a0d14; --tint:#2a1a20; --hero:#0a1018; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:400 1rem/1.65 var(--sans); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+  .skip { position:absolute; left:-999px; top:0; background:var(--accent); color:var(--accent-ink); padding:.6rem 1rem; z-index:100; }
+  .skip:focus { left:0; }
+  .wrap { max-width: 1020px; margin: 0 auto; padding: 0 1.5rem; }
 
-    /* ---------- Papers ---------- */
-    .paper {
-      padding: 16px 0;
-      border-bottom: 1px dashed var(--line);
-    }
-    .paper:last-child { border-bottom: none; padding-bottom: 0; }
-    .paper .title {
-      font-weight: bold;
-      font-size: 1.02em;
-      margin-bottom: 5px;
-    }
-    .paper .authors { color: #333; font-size: 0.95em; }
-    .paper .venue {
-      font-style: italic;
-      color: var(--muted);
-      font-size: 0.9em;
-      margin: 3px 0 7px;
-    }
-    .paper .links a {
-      display: inline-block;
-      font-family: Arial, sans-serif;
-      font-size: 0.78em;
-      background: var(--accent-soft);
-      color: var(--accent);
-      padding: 3px 10px;
-      border-radius: 5px;
-      margin-right: 6px;
-    }
-    .paper .links a:hover {
-      background: var(--accent);
-      color: #fff;
-      text-decoration: none;
-    }
+  /* nav */
+  .nav { position: sticky; top: 0; z-index: 20; background: var(--bg); background: color-mix(in srgb, var(--bg) 92%, transparent); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .nav .wrap { display:flex; align-items:center; justify-content:space-between; gap:1rem; height:3.5rem; }
+  .brand { font: 600 1.1rem var(--serif); color: var(--ink); text-decoration: none; }
+  .nav ul { display:flex; gap:1.4rem; list-style:none; margin:0; padding:0; flex-wrap:wrap; }
+  .nav ul a { color: var(--ink); text-decoration:none; font-size:.92rem; font-weight:500; }
+  .nav ul a:hover { color: var(--accent); }
 
-    /* ---------- Teaching ---------- */
-    .teach-group { margin-bottom: 18px; }
-    .teach-group:last-child { margin-bottom: 0; }
-    .teach-group strong {
-      display: block;
-      font-family: Arial, sans-serif;
-      font-size: 0.9em;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
-    .teach-group ul { margin: 0; padding-left: 20px; }
-    .teach-group li { margin-bottom: 4px; }
+  /* hero */
+  .hero { background: var(--hero); color: var(--hero-ink); }
+  .hero .wrap { display:grid; grid-template-columns: 150px 1fr; gap: 2.5rem; align-items:center; padding-top: 4rem; padding-bottom: 4rem; }
+  .mono { width:150px; height:150px; border-radius: 50%; display:grid; place-items:center; font: 600 3.2rem var(--serif); letter-spacing:.02em;
+          background: #811f33; color:#fff; box-shadow: 0 0 0 6px rgba(255,255,255,.08); }
+  h1 { font: 600 clamp(2.2rem, 5vw, 3.2rem)/1.1 var(--serif); letter-spacing:-.015em; margin:0; }
+  .creds { margin:.4rem 0 0; font-size:1.1rem; color: var(--hero-muted); font-weight:500; }
+  .affil { margin:1rem 0 0; padding:0; list-style:none; color: var(--hero-ink); }
+  .affil li { margin:.1rem 0; }
+  .affil span { color: var(--hero-muted); }
+  .cta { display:flex; flex-wrap:wrap; gap:.7rem; margin-top:1.6rem; }
+  .btn { display:inline-block; padding:.6rem 1.15rem; border-radius:8px; font-weight:600; font-size:.95rem; text-decoration:none;
+         background: var(--accent); color: var(--accent-ink); border:1px solid var(--accent); }
+  .btn:hover { filter: brightness(1.1); }
+  .btn.ghost { background:transparent; color: var(--hero-ink); border-color: rgba(255,255,255,.35); }
+  .btn.ghost:hover { background: rgba(255,255,255,.08); }
+  .btn.small { padding:.2rem .75rem; font-size:.85rem; border-radius:6px; }
 
-    footer {
-      text-align: center;
-      color: var(--muted);
-      font-family: Arial, sans-serif;
-      font-size: 0.85em;
-      padding: 0 24px 40px;
-    }
-  </style>
+  section { padding: 3.5rem 0 0; }
+  h2 { font: 600 1.8rem/1.2 var(--serif); margin:0 0 1.2rem; display:flex; align-items:center; gap:.8rem; }
+  h2::after { content:""; flex:1; height:1px; background: var(--line); }
+
+  /* research */
+  .lede { font: 400 1.2rem/1.65 var(--serif); max-width: 62ch; margin:0 0 1.4rem; }
+  .areas { display:grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: .9rem; list-style:none; padding:0; margin:0 0 1.5rem; }
+  .areas li { background: var(--surface); border:1px solid var(--line); border-top:3px solid var(--accent); border-radius:8px; padding:1rem 1.1rem; font-weight:600; }
+  .quote { margin:0; padding:1rem 1.25rem; background: var(--tint); border-left:3px solid var(--accent); font: italic 1.1rem/1.6 var(--serif); border-radius:0 8px 8px 0; }
+
+  /* publications */
+  .tools { display:flex; flex-direction:column; gap:.8rem; margin-bottom:1.5rem; }
+  .search { width:100%; padding:.7rem .95rem; font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--line); border-radius:8px; }
+  .chips { display:flex; flex-wrap:wrap; gap:.4rem; }
+  .chip { font:500 .85rem var(--sans); padding:.3rem .85rem; border-radius:999px; cursor:pointer; background:transparent; color:var(--ink); border:1px solid var(--line); }
+  .chip:hover { border-color: var(--accent); }
+  .chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  #count { color:var(--muted); font-size:.9rem; margin:0 0 1rem; }
+  .papers { list-style:none; margin:0; padding:0; display:grid; gap:1rem; }
+  .paper { background: var(--surface); border:1px solid var(--line); border-radius:10px; padding:1.15rem 1.35rem; }
+  .paper[hidden] { display:none; }
+  .kind { font-size:.75rem; font-weight:600; text-transform:uppercase; letter-spacing:.07em; color: var(--accent); }
+  .paper h3 { font: 600 1.18rem/1.35 var(--serif); margin:.3rem 0 .45rem; }
+  .paper h3 a { color: var(--ink); text-decoration:none; }
+  .paper h3 a:hover { color: var(--accent); text-decoration: underline; }
+  .authors { margin:0; font-size:.95rem; }
+  .venue { margin:.15rem 0 0; color:var(--muted); font-size:.9rem; }
+  .actions { margin:.8rem 0 0; display:flex; gap:.9rem; align-items:center; font-size:.9rem; }
+  .empty { color:var(--muted); }
+
+  /* teaching */
+  .teach { display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:1rem; }
+  .card { background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:1.25rem 1.4rem; }
+  .card h3 { font: 600 1.1rem/1.35 var(--serif); margin:0 0 .6rem; }
+  .card ul { margin:0; padding-left:1.1rem; }
+  .cv-box { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:1.4rem 1.6rem; }
+  .cv-box p { margin:0; font: 400 1.1rem var(--serif); }
+
+  footer { margin-top: 4rem; border-top:1px solid var(--line); padding:1.6rem 0 2.5rem; color:var(--muted); font-size:.88rem; }
+  footer .wrap { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.5rem 2rem; }
+
+  @media (max-width: 720px) {
+    .hero .wrap { grid-template-columns: 1fr; gap:1.5rem; padding-top:2.5rem; padding-bottom:2.5rem; }
+    .mono { width:100px; height:100px; font-size:2.2rem; }
+    .nav ul { gap:.9rem; }
+    .brand { display:none; }
+  }
+  @media print { .nav, .tools, .cta, .actions { display:none; } body { background:#fff; color:#000; } .hero { background:#fff; color:#000; } .creds,.affil span { color:#333; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+</style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-  <header>
-    <div class="header-inner">
-      <div class="avatar">AK</div>
-      <div class="header-text">
-        <h1>Amir Saman Khajegi</h1>
-        <p class="role">PharmD., CMM AoC</p>
-        <p class="affil">
-          USC Mann Department of Pharmaceutical Science<br>
-          M.S. in Art &amp; Science, NMU Department of Biology<br>
-          Bachelor of Science, Limestone University
-        </p>
-        <div class="header-links">
-          <a href="mailto:khajegi@usc.edu">khajegi@usc.edu</a>
-          <a href="cv.pdf">CV</a>
-        </div>
-      </div>
-    </div>
-  </header>
-
+<header class="nav">
   <div class="wrap">
-
-    <aside>
-      <h3>Navigation</h3>
-      <ul class="nav">
-        <li><a href="#research">Research Focus Area</a></li>
+    <a class="brand" href="#top">Amir Saman Khajegi</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#research">Research</a></li>
         <li><a href="#publications">Publications</a></li>
         <li><a href="#teaching">Teaching</a></li>
         <li><a href="#cv">CV</a></li>
       </ul>
-
-      <h3>Research Focus</h3>
-      <div class="focus">
-        <span>Glioblastoma</span>
-        <span>Sport Medicine</span>
-        <span>Psychiatry &amp; Psychology</span>
-        <span>Clinical Translation</span>
-      </div>
-    </aside>
-
-    <main>
-
-      <section id="research">
-        <h2>Research Focus Area</h2>
-        <p>
-          I am a researcher working on Multideciplinary and clinical translation research area. My interests include
-          Glioblastoma, Sport Medicine, and Psychiatry &amp; Psychology. Every researcher should be able to evaluate research papers independently. Let your success roar!
-        </p>
-      </section>
-
-      <section id="publications">
-        <h2>Publications</h2>
-
-        <!-- FIP 2025 Copenhagen -->
-        <div class="paper">
-          <div class="title">
-            <a href="fip-2025-copenhagen.pdf">Integrating Clinical Pharmacy Teams into Primary Care Provider (PCP) Settings: Improving Workflow Efficiency, Reducing Multitasking, and Improving Provider Well-being</a>
-          </div>
-          <div class="authors">Amir Saman Khajegi, Tatyana Gurvich</div>
-          <div class="venue">FIP 2025 Copenhagen &middot; Pharmacy Education</div>
-          <div class="links">
-            <a href="fip-2025-copenhagen.pdf">PDF</a>
-            <a href="https://pharmacyeducation.fip.org">Pharmacy Education</a>
-          </div>
-        </div>
-
-        <!-- Paper 1 -->
-        <div class="paper">
-          <div class="title">
-            <a href="gbm-molecular-profiling.pdf">Integrated Molecular Profiling of Glioblastoma Identifies Molecular Heterogeneity and Rare Actionable Alterations in a Real-World Cohort: Exploratory Case Series</a>
-          </div>
-          <div class="authors">Amir Saman Khajegi</div>
-          <div class="venue">USC Alfred E. Mann School of Pharmacy and Pharmaceutical Sciences</div>
-          <div class="links">
-            <a href="gbm-molecular-profiling.pdf">PDF</a>
-          </div>
-        </div>
-
-        <!-- Paper 2 -->
-        <div class="paper">
-          <div class="title">
-            <a href="idh1-recurrence-glioma.pdf">IDH1 Status as a Potential Indicator of Recurrence in IDH1-Mutant Gliomas: Case Studies</a>
-          </div>
-          <div class="authors">Amir Saman Khajegi</div>
-          <div class="venue">USC Alfred E. Mann School of Pharmacy and Pharmaceutical Sciences</div>
-          <div class="links">
-            <a href="idh1-recurrence-glioma.pdf">PDF</a>
-          </div>
-        </div>
-
-        <!-- Paper 3 -->
-        <div class="paper">
-          <div class="title">
-            <a href="fgfr2-fusion-gbm.pdf">Myxoid Stromal Change in an IDH1-Mutant Glioblastoma Harboring FGFR2 Fusions: A Case Report</a>
-          </div>
-          <div class="authors">Amir Saman Khajegi</div>
-          <div class="venue">USC Alfred E. Mann School of Pharmacy and Pharmaceutical Sciences</div>
-          <div class="links">
-            <a href="fgfr2-fusion-gbm.pdf">PDF</a>
-          </div>
-        </div>
-
-        <!-- Paper 4 -->
-        <div class="paper">
-          <div class="title">
-            <a href="lamp-idh1-perioperative.pdf">Rapid Perioperative IDH1 Mutation Detection in High-Grade Gliomas Using Novel LAMP Assay and IDH1 Peptide Nucleic Acid</a>
-          </div>
-          <div class="authors">Amir-Saman Khajegi, Stephanie Cheok, Jeffrey J. Feng, Oscar Aurelio, Gabriel Zada</div>
-          <div class="venue">USC Alfred E. Mann School of Pharmacy and Pharmaceutical Sciences; Medical College of Wisconsin; Keck School of Medicine of USC</div>
-          <div class="links">
-            <a href="lamp-idh1-perioperative.pdf">PDF</a>
-          </div>
-        </div>
-
-        <!-- Paper 5 -->
-        <div class="paper">
-          <div class="title">
-            <a href="creatine-swimming.pdf">Association of Creatine Monohydrate on Swimming Training and Sprint Swimming</a>
-          </div>
-          <div class="authors">Amir Saman Khajegi</div>
-          <div class="venue">USC Alfred E. Mann School of Pharmacy and Pharmaceutical Sciences</div>
-          <div class="links">
-            <a href="creatine-swimming.pdf">PDF</a>
-          </div>
-        </div>
-
-        <!-- Paper 6 -->
-        <div class="paper">
-          <div class="title">
-            <a href="precision-psychiatry-mdd.pdf">Precision Psychiatry for Major Depressive Disorder: A Systematic Review of the Evidence Base, Risk of Bias, and Gaps to Clinical Translation</a>
-          </div>
-          <div class="authors">Amir Saman Khajegi</div>
-          <div class="venue">Systematic Review</div>
-          <div class="links">
-            <a href="precision-psychiatry-mdd.pdf">PDF</a>
-          </div>
-        </div>
-
-        <!-- Paper 7 -->
-        <div class="paper">
-          <div class="title">
-            <a href="mental-health-stigma.pdf">Mental Health Stigma Across Social Contexts: Differential Compassion Toward Strangers Versus Loved Ones</a>
-          </div>
-          <div class="authors">Amir Saman Khajegi</div>
-          <div class="venue">University of Southern California &middot; Original Article</div>
-          <div class="links">
-            <a href="mental-health-stigma.pdf">PDF</a>
-          </div>
-        </div>
-
-        <!-- Paper 8 (NEW) -->
-        <div class="paper">
-          <div class="title">
-            <a href="painting-feeling.pdf">How Do You Feel When You Look at This Painting?</a>
-          </div>
-          <div class="authors">Amir Saman Khajegi</div>
-          <div class="venue">USC Mann School of Pharmacy and Pharmaceutical Sciences</div>
-          <div class="links">
-            <a href="painting-feeling.pdf">PDF</a>
-          </div>
-        </div>
-
-      </section>
-
-      <section id="teaching">
-        <h2>Teaching</h2>
-
-        <div class="teach-group">
-          <strong>Teaching Assistant, Northern Michigan University (Master's Program)</strong>
-          <ul>
-            <li>Principles of Biology</li>
-          </ul>
-        </div>
-
-        <div class="teach-group">
-          <strong>Teaching Assistant, University of Southern California (Dornsife College of Letters, Arts and Sciences)</strong>
-          <ul>
-            <li>Immunology</li>
-            <li>Biochemistry</li>
-            <li>Basics of Statistics</li>
-            <li>Introduction to Psychology</li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="cv">
-        <h2>CV</h2>
-        <p><a href="cv.pdf">Download my CV (PDF)</a></p>
-      </section>
-
-    </main>
+    </nav>
   </div>
+</header>
 
-  <footer>
-    Last updated: <span id="date"></span>
-  </footer>
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="mono" aria-hidden="true">AK</div>
+    <div>
+      <h1>Amir Saman Khajegi</h1>
+      <p class="creds">PharmD., CMM AoC</p>
+      <ul class="affil">
+        <li>USC Mann Department of Pharmaceutical Science</li>
+        <li>M.S. in Art &amp; Science, <span>NMU Department of Biology</span></li>
+        <li>Bachelor of Science, <span>Limestone University</span></li>
+      </ul>
+      <div class="cta">
+        <a class="btn" href="mailto:khajegi@usc.edu">khajegi@usc.edu</a>
+        <a class="btn ghost" href="cv.pdf">Download CV</a>
+      </div>
+    </div>
+  </div>
+</div>
 
-  <script>
-    document.getElementById("date").textContent =
-      new Date().toLocaleDateString("en-US", {year:"numeric", month:"long"});
-  </script>
+<main id="main" class="wrap">
+
+  <section id="research" aria-labelledby="h-research">
+    <h2 id="h-research">Research Focus Area</h2>
+    <p class="lede">I am a researcher working in multidisciplinary and clinical translation research. My interests include glioblastoma, sport medicine, and psychiatry &amp; psychology.</p>
+    <ul class="areas">
+      <li>Glioblastoma</li>
+      <li>Sport Medicine</li>
+      <li>Psychiatry &amp; Psychology</li>
+      <li>Clinical Translation</li>
+    </ul>
+    <p class="quote">Every researcher should be able to evaluate research papers independently. Let your success roar!</p>
+  </section>
+
+  <section id="publications" aria-labelledby="h-pubs">
+    <h2 id="h-pubs">Publications</h2>
+    <div class="tools">
+      <input class="search" id="q" type="search" placeholder="Search by title, topic, or co-author" aria-label="Search publications">
+      <div class="chips" id="chips" role="group" aria-label="Filter by research area"><button class="chip" type="button" data-topic="all" aria-pressed="true">All</button><button class="chip" type="button" data-topic="glio" aria-pressed="false">Glioblastoma</button><button class="chip" type="button" data-topic="sport" aria-pressed="false">Sport Medicine</button><button class="chip" type="button" data-topic="psych" aria-pressed="false">Psychiatry &amp; Psychology</button><button class="chip" type="button" data-topic="pharm" aria-pressed="false">Clinical Pharmacy</button></div>
+    </div>
+    <p id="count" aria-live="polite">Showing 9 of 9 publications</p>
+    <ol class="papers" id="papers">
+        <li class="paper" data-topic="pharm">
+          <span class="kind">Conference · Clinical Pharmacy</span>
+          <h3><a href="fip-2025-copenhagen.pdf">Integrating Clinical Pharmacy Teams into Primary Care Provider (PCP) Settings: Improving Workflow Efficiency, Reducing Multitasking, and Improving Provider Well-being</a></h3>
+          <p class="authors"><strong>Amir Saman Khajegi</strong>, Tatyana Gurvich</p>
+          <p class="venue">FIP 2025 Copenhagen · Pharmacy Education</p>
+          <p class="actions"><a class="btn small" href="fip-2025-copenhagen.pdf">PDF</a> <a href="https://pharmacyeducation.fip.org" rel="noopener">Pharmacy Education</a></p>
+        </li>
+        <li class="paper" data-topic="glio">
+          <span class="kind">Case series · Glioblastoma</span>
+          <h3><a href="gbm-molecular-profiling.pdf">Integrated Molecular Profiling of Glioblastoma Identifies Molecular Heterogeneity and Rare Actionable Alterations in a Real-World Cohort: Exploratory Case Series</a></h3>
+          <p class="authors"><strong>Amir Saman Khajegi</strong></p>
+          <p class="venue">USC Alfred E. Mann School of Pharmacy and Pharmaceutical Sciences</p>
+          <p class="actions"><a class="btn small" href="gbm-molecular-profiling.pdf">PDF</a></p>
+        </li>
+        <li class="paper" data-topic="glio">
+          <span class="kind">Case studies · Glioblastoma</span>
+          <h3><a href="idh1-recurrence-glioma.pdf">IDH1 Status as a Potential Indicator of Recurrence in IDH1-Mutant Gliomas: Case Studies</a></h3>
+          <p class="authors"><strong>Amir Saman Khajegi</strong></p>
+          <p class="venue">USC Alfred E. Mann School of Pharmacy and Pharmaceutical Sciences</p>
+          <p class="actions"><a class="btn small" href="idh1-recurrence-glioma.pdf">PDF</a></p>
+        </li>
+        <li class="paper" data-topic="glio">
+          <span class="kind">Case report · Glioblastoma</span>
+          <h3><a href="fgfr2-fusion-gbm.pdf">Myxoid Stromal Change in an IDH1-Mutant Glioblastoma Harboring FGFR2 Fusions: A Case Report</a></h3>
+          <p class="authors"><strong>Amir Saman Khajegi</strong></p>
+          <p class="venue">USC Alfred E. Mann School of Pharmacy and Pharmaceutical Sciences</p>
+          <p class="actions"><a class="btn small" href="fgfr2-fusion-gbm.pdf">PDF</a></p>
+        </li>
+        <li class="paper" data-topic="glio">
+          <span class="kind">Research · Glioblastoma</span>
+          <h3><a href="lamp-idh1-perioperative.pdf">Rapid Perioperative IDH1 Mutation Detection in High-Grade Gliomas Using Novel LAMP Assay and IDH1 Peptide Nucleic Acid</a></h3>
+          <p class="authors"><strong>Amir-Saman Khajegi</strong>, Stephanie Cheok, Jeffrey J. Feng, Oscar Aurelio, Gabriel Zada</p>
+          <p class="venue">USC Alfred E. Mann School of Pharmacy and Pharmaceutical Sciences; Medical College of Wisconsin; Keck School of Medicine of USC</p>
+          <p class="actions"><a class="btn small" href="lamp-idh1-perioperative.pdf">PDF</a></p>
+        </li>
+        <li class="paper" data-topic="sport">
+          <span class="kind">Research · Sport Medicine</span>
+          <h3><a href="creatine-swimming.pdf">Association of Creatine Monohydrate on Swimming Training and Sprint Swimming</a></h3>
+          <p class="authors"><strong>Amir Saman Khajegi</strong></p>
+          <p class="venue">USC Alfred E. Mann School of Pharmacy and Pharmaceutical Sciences</p>
+          <p class="actions"><a class="btn small" href="creatine-swimming.pdf">PDF</a></p>
+        </li>
+        <li class="paper" data-topic="psych">
+          <span class="kind">Systematic review · Psychiatry &amp; Psychology</span>
+          <h3><a href="precision-psychiatry-mdd.pdf">Precision Psychiatry for Major Depressive Disorder: A Systematic Review of the Evidence Base, Risk of Bias, and Gaps to Clinical Translation</a></h3>
+          <p class="authors"><strong>Amir Saman Khajegi</strong></p>
+          <p class="venue">Systematic Review</p>
+          <p class="actions"><a class="btn small" href="precision-psychiatry-mdd.pdf">PDF</a></p>
+        </li>
+        <li class="paper" data-topic="psych">
+          <span class="kind">Original article · Psychiatry &amp; Psychology</span>
+          <h3><a href="mental-health-stigma.pdf">Mental Health Stigma Across Social Contexts: Differential Compassion Toward Strangers Versus Loved Ones</a></h3>
+          <p class="authors"><strong>Amir Saman Khajegi</strong></p>
+          <p class="venue">University of Southern California · Original Article</p>
+          <p class="actions"><a class="btn small" href="mental-health-stigma.pdf">PDF</a></p>
+        </li>
+        <li class="paper" data-topic="psych">
+          <span class="kind">Research · Psychiatry &amp; Psychology</span>
+          <h3><a href="painting-feeling.pdf">How Do You Feel When You Look at This Painting?</a></h3>
+          <p class="authors"><strong>Amir Saman Khajegi</strong></p>
+          <p class="venue">USC Mann School of Pharmacy and Pharmaceutical Sciences</p>
+          <p class="actions"><a class="btn small" href="painting-feeling.pdf">PDF</a></p>
+        </li>
+    </ol>
+    <p id="none" class="empty" hidden>No publications match your search.</p>
+  </section>
+
+  <section id="teaching" aria-labelledby="h-teach">
+    <h2 id="h-teach">Teaching</h2>
+    <div class="teach">
+      <div class="card">
+        <h3>Teaching Assistant, Northern Michigan University (Master's Program)</h3>
+        <ul><li>Principles of Biology</li></ul>
+      </div>
+      <div class="card">
+        <h3>Teaching Assistant, University of Southern California (Dornsife College of Letters, Arts and Sciences)</h3>
+        <ul>
+          <li>Immunology</li>
+          <li>Biochemistry</li>
+          <li>Basics of Statistics</li>
+          <li>Introduction to Psychology</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="cv" aria-labelledby="h-cv">
+    <h2 id="h-cv">CV</h2>
+    <div class="cv-box">
+      <p>Full academic record, training, and presentations.</p>
+      <a class="btn" href="cv.pdf">Download my CV (PDF)</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Amir Saman Khajegi · USC Mann School of Pharmacy and Pharmaceutical Sciences</span>
+    <span>Last updated December 2026</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var topic = "all", term = "";
+  var items = [].slice.call(document.querySelectorAll(".paper"));
+  var chips = [].slice.call(document.querySelectorAll(".chip"));
+  function apply() {
+    var shown = 0, words = term.toLowerCase().split(/\s+/).filter(Boolean);
+    items.forEach(function (li) {
+      var ok = (topic === "all" || li.dataset.topic === topic);
+      if (ok && words.length) { var t = li.textContent.toLowerCase(); ok = words.every(function (w) { return t.indexOf(w) > -1; }); }
+      li.hidden = !ok; if (ok) shown++;
+    });
+    document.getElementById("count").textContent = "Showing " + shown + " of " + items.length + " publications";
+    document.getElementById("none").hidden = shown !== 0;
+  }
+  document.getElementById("q").addEventListener("input", function (e) { term = e.target.value; apply(); });
+  chips.forEach(function (c) {
+    c.addEventListener("click", function () {
+      topic = c.dataset.topic;
+      chips.forEach(function (x) { x.setAttribute("aria-pressed", String(x === c)); });
+      apply();
+    });
+  });
+})();
+</script>
 </body>
 </html>
